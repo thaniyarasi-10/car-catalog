@@ -1,4 +1,15 @@
 package com.kovanlabs.carcatalog.service;
 
-public class CarModelService {
+import com.kovanlabs.carcatalog.model.CarModel;
+import java.util.List;
+
+public interface CarModelService {
+
+    void createCar(CarModel car);
+
+    List<CarModel> getAllCars();
+
+    CarModel getCarById(Long id);
+
+    void deleteCar(Long id);
 }
